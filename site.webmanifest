@@ -1,0 +1,16 @@
+{
+  "name": "Study Vault",
+  "short_name": "Study Vault",
+  "description": "A personal local-first study app for class notes, flashcards, quizzes and exam prep.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#111612",
+  "theme_color": "#2f6b4f",
+  "icons": [
+    {
+      "src": "assets/icons/favicon.svg",
+      "sizes": "64x64",
+      "type": "image/svg+xml"
+    }
+  ]
+}

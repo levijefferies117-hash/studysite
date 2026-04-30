@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Study Vault | Quiz & Test Prep Tool</title>
+    <meta name="description" content="Upload class notes, generate quizzes, make practice tests, and revise for exams." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Study Vault" />
+    <meta property="og:description" content="Upload notes, generate quizzes, and practise for tests." />
+    <meta property="og:image" content="assets/images/social-preview.svg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+    <link rel="manifest" href="site.webmanifest" />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#app" aria-label="Study Vault home">
+        <span>SV</span>
+        <strong>Study Vault</strong>
+      </a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#upload">Upload</a>
+        <a href="#library">Library</a>
+        <a href="#quiz">Quiz</a>
+        <a href="#practice">Practice Test</a>
+      </nav>
+    </header>
+
+    <main id="app">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Personal Study Tool</p>
+          <h1>Upload class notes and turn them into quizzes.</h1>
+          <p>
+            A simple study website for saving class content, generating revision questions,
+            and practising before tests or exams.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#upload">Start Studying</a>
+            <button class="button light" type="button" data-action="export">Export Data</button>
+          </div>
+        </div>
+        <div class="hero-panel">
+          <span data-stat="documents">0</span>
+          <p>saved study documents</p>
+          <small>Stored locally in your browser.</small>
+        </div>
+      </section>
+
+      <section class="section" id="upload">
+        <div class="section-heading">
+          <p class="eyebrow">Step 1</p>
+          <h2>Add your class content.</h2>
+          <p>Upload readable files or paste notes from class. Keep it simple: the more clear notes you add, the better the quizzes become.</p>
+        </div>
+
+        <div class="upload-grid">
+          <div class="panel">
+            <label class="file-drop" data-drop-zone>
+              <input type="file" multiple data-file-input />
+              <strong>Choose files or drag them here</strong>
+              <span>Works best with TXT, Markdown, CSV, JSON and HTML files.</span>
+            </label>
+          </div>
+
+          <form class="panel note-form" data-note-form>
+            <label>
+              Topic name
+              <input name="title" type="text" placeholder="e.g. Legal Studies - Contracts" required />
+            </label>
+            <label>
+              Notes
+              <textarea name="content" rows="8" placeholder="Paste your class notes here..." required></textarea>
+            </label>
+            <button class="button primary" type="submit">Save Notes</button>
+          </form>
+        </div>
+      </section>
+
+      <section class="section soft" id="library">
+        <div class="section-heading">
+          <p class="eyebrow">Step 2</p>
+          <h2>Check your study library.</h2>
+          <p>Your saved content appears here. You can delete items or generate a quiz from everything saved.</p>
+        </div>
+        <div class="toolbar">
+          <button class="button dark" type="button" data-action="generate">Generate Quiz & Practice Test</button>
+          <button class="button light" type="button" data-action="clear">Clear All</button>
+          <label class="button light import-button">
+            Import Data
+            <input type="file" accept="application/json" data-import-file />
+          </label>
+        </div>
+        <div class="library-list" data-library-list></div>
+      </section>
+
+      <section class="section" id="quiz">
+        <div class="section-heading">
+          <p class="eyebrow">Step 3</p>
+          <h2>Quiz yourself.</h2>
+          <p>Answer one question at a time and reveal the answer when you are ready.</p>
+        </div>
+        <div class="quiz-box" data-quiz-box></div>
+      </section>
+
+      <section class="section soft" id="practice">
+        <div class="section-heading">
+          <p class="eyebrow">Step 4</p>
+          <h2>Practise like it is a test.</h2>
+          <p>Use these open-ended questions to write answers before checking the suggested answer.</p>
+        </div>
+        <div class="practice-list" data-practice-list></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <strong>Study Vault</strong>
+      <p>Made for simple personal study. Your saved notes stay in your browser unless you export them.</p>
+    </footer>
+
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>
